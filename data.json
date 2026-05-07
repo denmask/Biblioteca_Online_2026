@@ -1,0 +1,108 @@
+{
+  "libri": [
+    {
+      "id": "1",
+      "titolo": "Il Nome della Rosa",
+      "autore": "Umberto Eco",
+      "anno": 1980,
+      "genere": "Narrativa",
+      "descrizione": "Un giallo medievale ricco di colpi di scena e riflessioni filosofiche.",
+      "copie": 3,
+      "stato": "disponibile"
+    },
+    {
+      "id": "2",
+      "titolo": "Storia della Filosofia Occidentale",
+      "autore": "Bertrand Russell",
+      "anno": 1945,
+      "genere": "Filosofia",
+      "descrizione": "Un viaggio attraverso il pensiero occidentale dai presocratici al XX secolo.",
+      "copie": 1,
+      "stato": "prestito"
+    },
+    {
+      "id": "3",
+      "titolo": "Fondazione",
+      "autore": "Isaac Asimov",
+      "anno": 1951,
+      "genere": "Fantascienza",
+      "descrizione": "Il capolavoro della fantascienza classica sulla caduta e rinascita di un impero galattico.",
+      "copie": 4,
+      "stato": "disponibile"
+    },
+    {
+      "id": "4",
+      "titolo": "Il Giovane Holden",
+      "autore": "J.D. Salinger",
+      "anno": 1951,
+      "genere": "Narrativa",
+      "descrizione": "Un classico della letteratura americana sulla ribellione giovanile.",
+      "copie": 2,
+      "stato": "riservato"
+    },
+    {
+      "id": "5",
+      "titolo": "Breve Storia del Tempo",
+      "autore": "Stephen Hawking",
+      "anno": 1988,
+      "genere": "Saggistica",
+      "descrizione": "Divulgazione scientifica sulla cosmologia e i buchi neri.",
+      "copie": 2,
+      "stato": "disponibile"
+    },
+    {
+      "id": "6",
+      "titolo": "La Città della Gioia",
+      "autore": "Dominique Lapierre",
+      "anno": 1985,
+      "genere": "Narrativa",
+      "descrizione": "Un romanzo che esplora la vita nella Calcutta più povera.",
+      "copie": 1,
+      "stato": "prestito"
+    }
+  ],
+  "prestiti": [
+    {
+      "id": "p1",
+      "libroId": "2",
+      "libroTitolo": "Storia della Filosofia Occidentale",
+      "lettoreNome": "Mario Rossi",
+      "lettoreEmail": "mario.rossi@email.it",
+      "dataInizio": "2024-01-15",
+      "dataFine": "2024-02-15",
+      "stato": "attivo"
+    },
+    {
+      "id": "p2",
+      "libroId": "6",
+      "libroTitolo": "La Città della Gioia",
+      "lettoreNome": "Laura Bianchi",
+      "lettoreEmail": "laura.bianchi@email.it",
+      "dataInizio": "2024-01-20",
+      "dataFine": "2024-02-20",
+      "stato": "attivo"
+    }
+  ],
+  "utenti": [
+    {
+      "id": "u1",
+      "nome": "Mario",
+      "cognome": "Rossi",
+      "email": "mario.rossi@email.it",
+      "telefono": "3331234567",
+      "dataNascita": "1985-06-15",
+      "dataIscrizione": "2024-01-10",
+      "prestitiCount": 1
+    },
+    {
+      "id": "u2",
+      "nome": "Laura",
+      "cognome": "Bianchi",
+      "email": "laura.bianchi@email.it",
+      "telefono": "3337654321",
+      "dataNascita": "1990-09-22",
+      "dataIscrizione": "2024-01-18",
+      "prestitiCount": 1
+    }
+  ]
+}
